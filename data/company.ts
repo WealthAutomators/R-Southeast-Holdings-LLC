@@ -1,22 +1,17 @@
 export const company = {
-  name: "AAM Partners LLC",
-  tagline: "Everything You Need. Delivered with Confidence.",
+  name: "R Southeast Holdings LLC",
+  displayName: "R Southeast",
+  tagline: "Considered goods for contemporary city living.",
   description:
-    "AAM Partners LLC brings together quality products across multiple categories, helping families find everything they need in one trusted online marketplace.",
-  email: "aampartnersllc1@gmail.com",
+    "R Southeast Holdings LLC is a Philadelphia shop for thoughtfully selected products — home, work, travel, and everyday objects made for modern city life.",
+  email: "rsoutheastholdingsllc@gmail.com",
   address: {
-    street: "717 S Military Hwy",
-    city: "Virginia Beach",
-    state: "VA",
-    zip: "23464",
+    street: "1401 Walnut St",
+    city: "Philadelphia",
+    state: "PA",
+    zip: "19102",
     country: "United States",
   },
-  social: {
-    instagram: "https://instagram.com/aampartnersllc",
-    facebook: "https://facebook.com/aampartnersllc",
-    twitter: "https://twitter.com/aampartnersllc",
-    pinterest: "https://pinterest.com/aampartnersllc",
-  },
   hours: "Mon–Fri: 9am–6pm EST",
-  copyright: `© ${new Date().getFullYear()} AAM Partners LLC. All rights reserved.`,
+  copyright: `© ${new Date().getFullYear()} R Southeast Holdings LLC. All rights reserved.`,
 };

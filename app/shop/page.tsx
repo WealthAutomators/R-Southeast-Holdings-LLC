@@ -3,6 +3,7 @@ import { ShopContent } from "@/components/shop/shop-content";
 
 export const metadata = {
   title: "Shop",
+  description: "Shop considered goods for contemporary city living from R Southeast Holdings LLC.",
 };
 
 export default function ShopPage() {

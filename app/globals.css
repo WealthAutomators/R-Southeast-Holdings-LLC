@@ -1,19 +1,26 @@
 @import "tailwindcss";
 
 :root {
-  --background: #fafafa;
-  --foreground: #1f2937;
-  --primary: #7c3aed;
-  --primary-foreground: #ffffff;
-  --accent: #f59e0b;
-  --accent-foreground: #ffffff;
-  --pink: #ec4899;
-  --muted: #f3f4f6;
-  --muted-foreground: #6b7280;
-  --border: #e5e7eb;
-  --ring: #7c3aed;
-  --card: #ffffff;
-  --radius: 12px;
+  --background: #f6f4f0;
+  --ivory: #f3efe8;
+  --foreground: #1a1a1a;
+  --primary: #1c1c1c;
+  --primary-foreground: #f6f4f0;
+  --accent: #7a3b3b;
+  --accent-foreground: #faf7f4;
+  --muted: #ebe8e3;
+  --muted-foreground: #5c5a56;
+  --border: #d9d5cf;
+  --ring: #4a5c6a;
+  --card: #fbfaf7;
+  --graphite: #3a3a3a;
+  --slate: #4a5c6a;
+  --forest: #3d4f45;
+  --taupe: #a09080;
+  --cobalt: #3a4f73;
+  --brick: #8b4a42;
+  --stone: #c8c4be;
+  --radius: 2px;
 }
 
 @theme inline {
@@ -23,21 +30,45 @@
   --color-primary-foreground: var(--primary-foreground);
   --color-accent: var(--accent);
   --color-accent-foreground: var(--accent-foreground);
-  --color-pink: var(--pink);
   --color-muted: var(--muted);
   --color-muted-foreground: var(--muted-foreground);
   --color-border: var(--border);
   --color-ring: var(--ring);
   --color-card: var(--card);
-  --font-sans: var(--font-inter);
-  --radius-lg: 12px;
-  --radius-xl: 12px;
+  --color-graphite: var(--graphite);
+  --color-slate: var(--slate);
+  --color-forest: var(--forest);
+  --color-taupe: var(--taupe);
+  --color-cobalt: var(--cobalt);
+  --color-brick: var(--brick);
+  --color-stone: var(--stone);
+  --color-ivory: var(--ivory);
+  --font-sans: var(--font-dm-sans);
+  --font-serif: var(--font-newsreader);
+  --radius-lg: 2px;
+  --radius-xl: 4px;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+  font-family: var(--font-dm-sans), system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+.font-serif {
+  font-family: var(--font-newsreader), "Iowan Old Style", Palatino, Georgia, serif;
+}
+
+:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 3px;
 }
 
 @keyframes accordion-down {
@@ -62,10 +93,11 @@ body {
   margin-top: 1rem;
 }
 
-html {
-  scroll-behavior: smooth;
+@keyframes kenburns {
+  from { transform: scale(1); }
+  to { transform: scale(1.06); }
 }
 
-body {
-  overflow-x: hidden;
+.hero-kenburns {
+  animation: kenburns 18s ease-out forwards;
 }

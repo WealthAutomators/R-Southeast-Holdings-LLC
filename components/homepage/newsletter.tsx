@@ -5,6 +5,7 @@ import { newsletter } from "@/data/homepage";
 import { Container } from "@/components/ui/container";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
+import { Label } from "@/components/ui/label";
 
 export function Newsletter() {
   const [email, setEmail] = useState("");
@@ -19,33 +20,34 @@ export function Newsletter() {
   };
 
   return (
-    <section className="py-12 md:py-16">
+    <section className="border-t border-border bg-ivory py-16 md:py-24">
       <Container>
-        <div className="relative overflow-hidden rounded-xl px-6 py-12 text-center md:px-16 md:py-16">
-          <div className="absolute inset-0 bg-gradient-to-br from-primary via-primary to-purple-900" />
-          <div className="absolute -right-10 -top-10 h-40 w-40 rounded-full bg-white/5" />
-          <div className="absolute -bottom-10 -left-10 h-32 w-32 rounded-full bg-accent/10" />
-          <div className="relative">
-            <h2 className="text-2xl font-semibold tracking-tight text-white md:text-3xl">{newsletter.title}</h2>
-            <p className="mx-auto mt-3 max-w-lg text-white/80">{newsletter.description}</p>
-            {submitted ? (
-              <p className="mt-8 text-sm font-medium text-accent">Thank you for subscribing!</p>
-            ) : (
-              <form onSubmit={handleSubmit} className="mx-auto mt-8 flex max-w-md flex-col gap-3 sm:flex-row">
+        <div className="mx-auto max-w-xl text-center">
+          <h2 className="font-serif text-4xl font-medium tracking-tight md:text-5xl">{newsletter.title}</h2>
+          <p className="mt-4 text-muted-foreground">{newsletter.description}</p>
+          {submitted ? (
+            <p className="mt-8 text-sm">You&apos;re on the list. We&apos;ll write when there&apos;s something worth sending.</p>
+          ) : (
+            <form onSubmit={handleSubmit} className="mx-auto mt-8 flex max-w-md flex-col gap-3 sm:flex-row">
+              <div className="flex-1 text-left">
+                <Label htmlFor="newsletter-email" className="sr-only">
+                  Email address
+                </Label>
                 <Input
+                  id="newsletter-email"
                   type="email"
                   placeholder={newsletter.placeholder}
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   required
-                  className="flex-1 border-white/20 bg-white/10 text-white placeholder:text-white/50 backdrop-blur-sm"
+                  autoComplete="email"
                 />
-                <Button type="submit" size="lg" variant="accent" className="shrink-0">
-                  {newsletter.buttonText}
-                </Button>
-              </form>
-            )}
-          </div>
+              </div>
+              <Button type="submit" size="lg" className="shrink-0">
+                {newsletter.buttonText}
+              </Button>
+            </form>
+          )}
         </div>
       </Container>
     </section>
