@@ -6,7 +6,7 @@ export const testimonials: Testimonial[] = [
     name: "Priya N.",
     rating: 5,
     text: "I've had the Double Coat Hook for about a month and use it around the house. Highlights for me: dual prongs and wall-mount screws included. Exactly as described.",
-    location: "Philadelphia, PA",
+    location: "Austin, TX",
   },
   {
     id: "2",
@@ -41,6 +41,6 @@ export const testimonials: Testimonial[] = [
     name: "David H.",
     rating: 4,
     text: "The Everyday Leather Belt does the job in my evening routine. A touch smaller than I pictured, but details like the five holes make up for it.",
-    location: "Philadelphia, PA",
+    location: "Denver, CO",
   },
 ];
