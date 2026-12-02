@@ -2,7 +2,7 @@ import { EditorialCollection, Feature, HeroSlide, PromoBanner } from "@/types";
 import { FREE_SHIPPING_THRESHOLD } from "@/lib/constants";
 import { formatPrice } from "@/lib/format";
 
-export const utilityBarMessage = `Complimentary shipping on orders ${formatPrice(FREE_SHIPPING_THRESHOLD)}+  ·  Walnut Street, Philadelphia`;
+export const utilityBarMessage = `Complimentary shipping on orders ${formatPrice(FREE_SHIPPING_THRESHOLD)}+`;
 
 export const heroSlides: HeroSlide[] = [
   {
@@ -224,7 +224,7 @@ export const promotionalBanner: PromoBanner = {
 export const aboutSection = {
   title: "A considered catalog.",
   description:
-    "R Southeast Holdings LLC gathers useful, well-designed objects for contemporary city living — from Walnut Street in Philadelphia, for rooms, commutes, and the days in between.",
+    "R Southeast Holdings LLC gathers useful, well-designed objects for contemporary city living — for rooms, commutes, and the days in between.",
   checklist: [
     "A focused catalog across home, work, travel, and personal",
     "Pieces chosen for everyday utility",

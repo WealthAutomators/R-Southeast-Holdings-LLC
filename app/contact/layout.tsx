@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: "Contact R Southeast Holdings LLC at 1401 Walnut St, Philadelphia, PA 19102.",
+  description: "Contact R Southeast Holdings LLC.",
 };
 
 export default function ContactLayout({ children }: { children: React.ReactNode }) {

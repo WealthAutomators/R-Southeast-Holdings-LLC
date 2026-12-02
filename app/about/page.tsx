@@ -17,7 +17,7 @@ export default function AboutPage() {
     <>
       <PageHero
         title={company.name}
-        description="A Philadelphia shop for thoughtfully selected products — home, work, travel, and everyday objects made for contemporary city life."
+        description="A shop for thoughtfully selected products — home, work, travel, and everyday objects made for contemporary city life."
         breadcrumbs={[{ label: "About" }]}
       />
 
@@ -33,7 +33,6 @@ export default function AboutPage() {
               and not a financial-services brand wearing a storefront.
             </p>
             <p className="mt-4">
-              The shop is based at {company.address.street}, {company.address.city}, {company.address.state} {company.address.zip}.
               From lighting and tableware to bags, layers, and small personal pieces, the catalog is assembled
               for contemporary everyday life.
             </p>
